@@ -8,6 +8,11 @@
 *.VC.db
 *.VC.opendb
 
+bin/*
+build/*
+.idea/
+
+
 # CMake / Ninja 生成物
 out/
 build/
